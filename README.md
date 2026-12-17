@@ -27,7 +27,7 @@ python tools/fit_twin.py data/example_x8-120_synthetic.csv --motor X8-120
 
 ## Results so far
 
-- **CAN bus (2026-09-26, both legs, read-only):** the firmware contains the old retry storm, but the 8 MHz MCP2515
+- **CAN bus (2026-09-26, both legs, read-only):** firmware .54 fixes the old retry storm, but the 8 MHz MCP2515
   timing is out of spec. The live run did not pass the five-minute gate (procedures/CAN_BUS.md).
 - **Motor curves:** none measured yet. `data/example_x8-120_synthetic.csv` is synthetic, generated from the datasheet
   so the fitter can be tested; it is not a measurement.
